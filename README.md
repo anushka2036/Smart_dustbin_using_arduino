@@ -137,9 +137,9 @@ A simple GitHub repository can be organized as:
 ```text
 Smart-Dustbin-Arduino/
 │
-├── smart.ino
-├── circuit-diagram.png
-└── README.md
+├── README.md
+├── dustbin_circuit_diagram.png
+└── smart.ino
 ```
 
 You can also add photographs of the assembled dustbin later:
